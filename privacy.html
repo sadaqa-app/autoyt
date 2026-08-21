@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoYT — Privacy Policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; max-width: 42rem;
+         margin: 4rem auto; padding: 0 1.25rem; line-height: 1.65; color: #1b1b1f; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.1rem; margin-top: 2rem; }
+  p.sub { color: #5c5c66; margin-top: 0; }
+  a { color: #1a56a8; }
+  ul { padding-left: 1.25rem; }
+</style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="sub">AutoYT — last updated 21 August 2026</p>
+
+  <p>
+    AutoYT ("the app") is a private Android application built and used by a single person to
+    upload videos to YouTube channels that they own. It is not published on any app store and
+    is not offered to other users.
+  </p>
+
+  <h2>Information the app accesses</h2>
+  <p>
+    When you connect a channel, the app asks Google for permission to use two YouTube scopes:
+  </p>
+  <ul>
+    <li><code>youtube.upload</code> — to upload videos to the connected channel.</li>
+    <li><code>youtube.readonly</code> — to read the connected channel's name, so the app can
+        label it in its own list.</li>
+  </ul>
+
+  <h2>Where data is stored</h2>
+  <p>
+    All data stays on the device where the app is installed. Specifically:
+  </p>
+  <ul>
+    <li>OAuth tokens are stored in encrypted storage on the device, protected by the Android
+        Keystore. They are never transmitted anywhere except to Google's own OAuth and YouTube
+        endpoints.</li>
+    <li>The list of pending uploads (video links, titles, descriptions, schedules) is stored in
+        a local database on the device.</li>
+    <li>Downloaded video files are written to the app's private cache and deleted immediately
+        after the upload finishes.</li>
+  </ul>
+
+  <h2>What the app does not do</h2>
+  <ul>
+    <li>It has no backend server. No data is sent to the developer or to any analytics service.</li>
+    <li>It does not collect, sell, share, or transfer any personal information to third parties.</li>
+    <li>It does not read, modify, or delete existing videos on any channel. It only creates
+        new uploads.</li>
+    <li>It does not use Google user data to train any machine learning or AI model.</li>
+  </ul>
+
+  <h2>Third-party requests</h2>
+  <p>
+    To fetch a video from a public link that you paste into the app, the app makes an HTTP
+    request to the video's public page or to a public download endpoint. Only the link you
+    supplied is sent. No account information, token, or personal data is included in those
+    requests.
+  </p>
+
+  <h2>Use of Google user data</h2>
+  <p>
+    The app's use of information received from Google APIs adheres to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API
+    Services User Data Policy</a>, including the Limited Use requirements.
+  </p>
+
+  <h2>Removing access</h2>
+  <p>
+    You can disconnect a channel inside the app at any time, which deletes its stored tokens
+    from the device. You can also revoke access at
+    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+    Uninstalling the app deletes all of its local data.
+  </p>
+
+  <h2>Retention</h2>
+  <p>
+    Data is kept only while the app is installed and the channel is connected. There is no
+    server-side copy to retain or delete.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    Questions about this policy can be sent to the developer contact address listed on the
+    app's Google Cloud project.
+  </p>
+</body>
+</html>
